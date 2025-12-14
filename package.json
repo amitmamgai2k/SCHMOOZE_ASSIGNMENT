@@ -1,0 +1,16 @@
+{
+  "name": "unpaid_assignment",
+  "version": "1.0.0",
+  "description": "This project is a MERN stack application built for the Schmooze Media assignment.",
+  "main": "index.js",
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^5.4.296"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
